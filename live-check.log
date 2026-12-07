@@ -1,0 +1,460 @@
+PASS robots.txt returns 200 text/plain
+PASS robots.txt: OAI-SearchBot allowed, /api/ disallowed
+PASS robots.txt: Claude-SearchBot and PerplexityBot in the search-crawler group
+PASS robots.txt: GPTBot left to the default rule (unchanged)
+PASS robots.txt: default group keeps /api/ blocked
+PASS robots.txt: sitemap URL listed
+PASS sitemap.xml returns 200 XML
+PASS sitemap.xml valid, 21 https URLs on https://trackmyship.co
+PASS sitemap.xml has no query-string URLs
+PASS sitemap.xml: no duplicates, no trailing slashes
+PASS sitemap.xml: every URL has a valid lastmod date
+PASS robots.txt blocks only /api/ (pages, CSS, JS, images and tracking links stay crawlable)
+PASS llms.txt returns 200 with key pages
+PASS llms.txt: blog, about, privacy, terms, independence and tracking-result rules
+PASS llms.txt links only to indexable sitemap pages (21)
+PASS ads.txt returns AdSense line
+PASS sitemap.xml lists the blog and 11 posts
+PASS blog RSS feed valid with 11 posts
+PASS llms.txt lists every blog post
+PASS home page links to every blog post
+PASS blog post shows its related articles
+PASS /: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Track My Ship – Track Your Courier Online'] ld=2/True text=True)
+PASS /dtdc-tracking: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /dtdc-tracking: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['DTDC Tracking'] ld=2/True text=True)
+PASS /bluedart-tracking: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /bluedart-tracking: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Blue Dart Tracking'] ld=2/True text=True)
+PASS /delhivery-tracking: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /delhivery-tracking: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Delhivery Tracking'] ld=2/True text=True)
+PASS /speed-post-tracking: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /speed-post-tracking: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Speed Post (India Post) Tracking'] ld=2/True text=True)
+PASS /parcel-tracking-guide: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /parcel-tracking-guide: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Parcel tracking guide'] ld=2/True text=True)
+PASS /contact: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /contact: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['About & Contact'] ld=2/True text=True)
+PASS /privacy-policy: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /privacy-policy: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Privacy Policy'] ld=2/True text=True)
+PASS /terms: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /terms: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Terms of Use'] ld=2/True text=True)
+PASS /blog: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Track My Ship Blog'] ld=2/True text=True)
+PASS /blog/fake-courier-sms-scams: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/fake-courier-sms-scams: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Fake courier SMS and calls: how to spot a delivery scam'] ld=2/True text=True)
+PASS /blog/how-long-does-courier-take-india: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/how-long-does-courier-take-india: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['How long does a courier take in India? Delivery times explained'] ld=2/True text=True)
+PASS /blog/cash-on-delivery-tips: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/cash-on-delivery-tips: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Cash on delivery: how it works and what to check before you pay'] ld=2/True text=True)
+PASS /blog/change-delivery-address-after-shipping: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/change-delivery-address-after-shipping: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Can you change the delivery address after a parcel is shipped?'] ld=2/True text=True)
+PASS /blog/how-to-pack-a-parcel-for-courier: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/how-to-pack-a-parcel-for-courier: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['How to pack a parcel for courier so it arrives safely'] ld=2/True text=True)
+PASS /blog/parcel-stuck-in-transit: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/parcel-stuck-in-transit: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Parcel stuck in transit? Why tracking stops and what to do'] ld=2/True text=True)
+PASS /blog/damaged-parcel-what-to-do: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/damaged-parcel-what-to-do: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Received a damaged parcel? What to do'] ld=2/True text=True)
+PASS /blog/delivered-but-not-received: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/delivered-but-not-received: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=["Parcel shows Delivered but you didn't get it? What to do"] ld=2/True text=True)
+PASS /blog/out-for-delivery-not-delivered: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/out-for-delivery-not-delivered: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['Out for delivery but not delivered: why it happens and what to do'] ld=2/True text=True)
+PASS /blog/rto-meaning-in-courier-tracking: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/rto-meaning-in-courier-tracking: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['What does RTO mean in courier tracking?'] ld=2/True text=True)
+PASS /blog/how-to-write-delivery-address-india: social tags, lang, viewport, one canonical, H2s, no X-Robots-Tag header
+PASS /blog/how-to-write-delivery-address-india: 200, canonical, indexable, server-rendered, one H1, JSON-LD valid (status=200 canonical=True ssr=True h1=['How to write a delivery address in India so your parcel arrives'] ld=2/True text=True)
+PASS page titles are unique
+PASS no FAQPage markup (Google limits FAQ rich results to government/health sites)
+PASS home: Organization, WebSite, WebPage structured data
+PASS every other page: WebPage + BreadcrumbList
+PASS guide: Article; contact: AboutPage
+PASS /blog: Blog + breadcrumb structured data
+PASS /blog/fake-courier-sms-scams: BlogPosting + breadcrumb structured data
+FAIL /blog/fake-courier-sms-scams: article tags, direct answer and related posts
+PASS /blog/how-long-does-courier-take-india: BlogPosting + breadcrumb structured data
+FAIL /blog/how-long-does-courier-take-india: article tags, direct answer and related posts
+PASS /blog/cash-on-delivery-tips: BlogPosting + breadcrumb structured data
+FAIL /blog/cash-on-delivery-tips: article tags, direct answer and related posts
+PASS /blog/change-delivery-address-after-shipping: BlogPosting + breadcrumb structured data
+FAIL /blog/change-delivery-address-after-shipping: article tags, direct answer and related posts
+PASS /blog/how-to-pack-a-parcel-for-courier: BlogPosting + breadcrumb structured data
+FAIL /blog/how-to-pack-a-parcel-for-courier: article tags, direct answer and related posts
+PASS /blog/parcel-stuck-in-transit: BlogPosting + breadcrumb structured data
+FAIL /blog/parcel-stuck-in-transit: article tags, direct answer and related posts
+PASS /blog/damaged-parcel-what-to-do: BlogPosting + breadcrumb structured data
+FAIL /blog/damaged-parcel-what-to-do: article tags, direct answer and related posts
+PASS /blog/delivered-but-not-received: BlogPosting + breadcrumb structured data
+FAIL /blog/delivered-but-not-received: article tags, direct answer and related posts
+PASS /blog/out-for-delivery-not-delivered: BlogPosting + breadcrumb structured data
+FAIL /blog/out-for-delivery-not-delivered: article tags, direct answer and related posts
+PASS /blog/rto-meaning-in-courier-tracking: BlogPosting + breadcrumb structured data
+FAIL /blog/rto-meaning-in-courier-tracking: article tags, direct answer and related posts
+PASS /blog/how-to-write-delivery-address-india: BlogPosting + breadcrumb structured data
+FAIL /blog/how-to-write-delivery-address-india: article tags, direct answer and related posts
+PASS meta descriptions are unique
+PASS internal link / -> 200
+PASS internal link /blog -> 200
+PASS internal link /blog/cash-on-delivery-tips -> 200
+PASS internal link /blog/change-delivery-address-after-shipping -> 200
+PASS internal link /blog/damaged-parcel-what-to-do -> 200
+PASS internal link /blog/delivered-but-not-received -> 200
+PASS internal link /blog/fake-courier-sms-scams -> 200
+PASS internal link /blog/how-long-does-courier-take-india -> 200
+PASS internal link /blog/how-to-pack-a-parcel-for-courier -> 200
+PASS internal link /blog/how-to-write-delivery-address-india -> 200
+PASS internal link /blog/out-for-delivery-not-delivered -> 200
+PASS internal link /blog/parcel-stuck-in-transit -> 200
+PASS internal link /blog/rto-meaning-in-courier-tracking -> 200
+PASS internal link /bluedart-tracking -> 200
+PASS internal link /contact -> 200
+PASS internal link /delhivery-tracking -> 200
+PASS internal link /dtdc-tracking -> 200
+PASS internal link /parcel-tracking-guide -> 200
+PASS internal link /privacy-policy -> 200
+PASS internal link /speed-post-tracking -> 200
+PASS internal link /terms -> 200
+PASS trailing slash 301 -> /dtdc-tracking
+PASS www.trackmyship.co 301 -> main domain (301 https://trackmyship.co/terms)
+PASS http 301 -> https (301 https://trackmyship.co/terms)
+PASS /index.html 301 -> home page
+PASS tracking result /?q=TEST123456: noindex (meta + header), number not in page metadata
+PASS tracking result /?q=TEST123456&courier=dtdc: noindex (meta + header), number not in page metadata
+PASS tracking result /?courier=dtdc&q=TEST123456: noindex (meta + header), number not in page metadata
+PASS tracking result /dtdc-tracking?q=TEST123456: noindex (meta + header), number not in page metadata
+PASS tracking result /?q=: noindex (meta + header), number not in page metadata
+PASS tracking result /blog?q=x: noindex (meta + header), number not in page metadata
+PASS /: indexable, canonical = home page (no accidental noindex)
+PASS /?utm_source=facebook: indexable, canonical = home page (no accidental noindex)
+PASS /?courier=dtdc: indexable, canonical = home page (no accidental noindex)
+PASS /api/ responses are noindex
+PASS retired thin courier page: 410 Gone, no ad, not in sitemap
+FAIL home page does not link to retired courier pages
+PASS courier page has its own tips and no copy of the general FAQ
+PASS /dtdc-tracking: in-depth courier guide is server-rendered
+PASS /bluedart-tracking: in-depth courier guide is server-rendered
+PASS /delhivery-tracking: in-depth courier guide is server-rendered
+PASS /speed-post-tracking: in-depth courier guide is server-rendered
+PASS AdSense script loaded exactly once
+PASS unknown page returns 404 + noindex
+PASS Referrer-Policy allows map tiles
+PASS mobile-number search explains it is not available (400)
+PASS /: no shipment or personal data in public HTML
+PASS /dtdc-tracking: no shipment or personal data in public HTML
+PASS /bluedart-tracking: no shipment or personal data in public HTML
+PASS /delhivery-tracking: no shipment or personal data in public HTML
+PASS /speed-post-tracking: no shipment or personal data in public HTML
+PASS /parcel-tracking-guide: no shipment or personal data in public HTML
+PASS /contact: no shipment or personal data in public HTML
+PASS /privacy-policy: no shipment or personal data in public HTML
+PASS /terms: no shipment or personal data in public HTML
+PASS /blog: no shipment or personal data in public HTML
+PASS /blog/fake-courier-sms-scams: no shipment or personal data in public HTML
+PASS /blog/how-long-does-courier-take-india: no shipment or personal data in public HTML
+PASS /blog/cash-on-delivery-tips: no shipment or personal data in public HTML
+PASS /blog/change-delivery-address-after-shipping: no shipment or personal data in public HTML
+PASS /blog/how-to-pack-a-parcel-for-courier: no shipment or personal data in public HTML
+PASS /blog/parcel-stuck-in-transit: no shipment or personal data in public HTML
+PASS /blog/damaged-parcel-what-to-do: no shipment or personal data in public HTML
+PASS /blog/delivered-but-not-received: no shipment or personal data in public HTML
+PASS /blog/out-for-delivery-not-delivered: no shipment or personal data in public HTML
+PASS /blog/rto-meaning-in-courier-tracking: no shipment or personal data in public HTML
+PASS /blog/how-to-write-delivery-address-india: no shipment or personal data in public HTML
+PASS main CSS inlined (no render-blocking stylesheet)
+PASS no web-font requests (system fonts)
+PASS Google Analytics loads after the page
+PASS AdSense script and ad unit present on home page
+PASS AdSense ad unit present in guide
+PASS Content-Security-Policy set (no inline scripts except hashed Google tag)
+PASS HSTS header set
+PASS X-Content-Type-Options: nosniff
+PASS X-Powered-By header hidden
+PASS API rejects SQL injection safely (400)
+PASS API rejects SQL injection (union) safely (404)
+PASS API rejects XSS safely (400)
+PASS API rejects XSS (attribute) safely (400)
+PASS API rejects NoSQL injection safely (400)
+PASS API rejects path traversal safely (400)
+PASS API rejects command injection safely (400)
+PASS API rejects oversized input safely (400)
+PASS API handles array parameters without a server error (400)
+PASS API handles bad courier without a server error (400)
+PASS API handles empty without a server error (400)
+PASS unknown page does not reflect injected HTML
+PASS tracking link does not reflect injected HTML
+PASS /../server/.env not exposed (400)
+PASS /server/.env not exposed (404)
+PASS /.env not exposed (404)
+PASS /.git/config not exposed (404)
+PASS /package.json not exposed (404)
+PASS /server/src/index.js not exposed (404)
+PASS POST requests refused (403)
+PASS API not callable from other websites (CORS)
+PASS security.txt published
+
+12 failure(s)
+===== GET https://trackmyship.co/
+HTTP/2 200 
+date: Mon, 07 Dec 2026 15:39:58 GMT
+content-type: text/html; charset=utf-8
+content-length: 26677
+cache-control: no-cache
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'none';img-src 'self' data: https:;object-src 'none';script-src 'self' 'sha256-3W57GrC+EnegdbEkov+LJjp4VtfNeHjs6uDLBflu0xY=' https://*.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://partner.googleadservices.com https://www.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://www.google.com https://*.adtrafficquality.google
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"6835-H9DTPrCbGDGjLFRa7HARO1TgfoE"
+origin-agent-cluster: ?1
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 148
+ratelimit-reset: 42
+referrer-policy: strict-origin-when-cross-origin
+ss-product-id: paas-nodejs-v1
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Origin
+x-airo-supervisor-request-id: dc6c810e06145bc7
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=zsXCD2YEUc0PqYH4lG9XMr9A6Y0aLWzSCyeytGMFnTY-1796657998.9452753-1.0.1.1-H8AcjOQMUTpt1XP2J2tgLkvpZUMDUaxGAzLNe.20CIZT208H44ryAfe2UKrmkrLZHx4mM3VR7vRpPNEO_y2kfz72ZJGyfV1u7s0KgJ12uhpeNnJ_S0frpfnTHt5tJVMN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:58 GMT
+server: cloudflare
+cf-ray: a664a04d6a7985bc-SEA
+
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) – Google Analytics 4. Only loads on the live domain, so local
+         development and automated tests don't count as visitors. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+===== GET https://trackmyship.co/?q=TEST123456
+HTTP/2 200 
+date: Mon, 07 Dec 2026 15:39:59 GMT
+content-type: text/html; charset=utf-8
+content-length: 26654
+cache-control: no-cache
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'none';img-src 'self' data: https:;object-src 'none';script-src 'self' 'sha256-3W57GrC+EnegdbEkov+LJjp4VtfNeHjs6uDLBflu0xY=' https://*.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://partner.googleadservices.com https://www.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://www.google.com https://*.adtrafficquality.google
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"681e-pK2Er5UJumdBA0wpAvLws8QWCd8"
+origin-agent-cluster: ?1
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 147
+ratelimit-reset: 41
+referrer-policy: strict-origin-when-cross-origin
+ss-product-id: paas-nodejs-v1
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Origin
+x-airo-supervisor-request-id: dbbf15957c8af986
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=WxXqk4ItysSV_7Jj7BmpMgou.ZTFItKLIqf0mR7qy2c-1796657999.0793645-1.0.1.1-mHziy727KFvdueoZ_JxgHzgIBfGxmDhjkrCi5rGfkUz62ySoQ4U0BwKgoO91G58iIXir__v4311IVYAsam1IUwXUBop3lFfB_8j5YrN.dybJ2XEHEkqGyE2eciSzJ3pP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:59 GMT
+server: cloudflare
+cf-ray: a664a04e3b3d76c8-SEA
+
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) – Google Analytics 4. Only loads on the live domain, so local
+         development and automated tests don't count as visitors. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+===== GET https://trackmyship.co/dtdc-tracking/
+HTTP/2 301 
+date: Mon, 07 Dec 2026 15:39:59 GMT
+content-type: text/plain; charset=utf-8
+content-length: 70
+location: https://trackmyship.co/dtdc-tracking
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 146
+ratelimit-reset: 41
+ss-product-id: paas-nodejs-v1
+vary: Origin
+vary: Accept
+x-airo-supervisor-request-id: 60ada5ff7f12b971
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=eRAkV8ROfyu40jnXLklTHMpxIJ3poVPfsj68.vHnUKo-1796657999.2058766-1.0.1.1-VjWTwYbw7Z0CROzn_0vnNk7juaNFmrlUMF8Ky6Z3f_GGxewzB7e4MaEOS4_bcf9AZNU1VZEBgx.s4djihtGuUur3gafJUmOYBj7mnX67jZgi9qGVLQHVIKYeDq1BhDWk; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:59 GMT
+server: cloudflare
+cf-ray: a664a04f0cb28157-SEA
+
+Moved Permanently. Redirecting to https://trackmyship.co/dtdc-tracking
+===== GET https://trackmyship.co/no-such-page
+HTTP/2 404 
+date: Mon, 07 Dec 2026 15:39:59 GMT
+content-type: text/html; charset=utf-8
+content-length: 25705
+cache-control: no-cache
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'none';img-src 'self' data: https:;object-src 'none';script-src 'self' 'sha256-3W57GrC+EnegdbEkov+LJjp4VtfNeHjs6uDLBflu0xY=' https://*.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://partner.googleadservices.com https://www.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://www.google.com https://*.adtrafficquality.google
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"6469-YXmKfkJABLulBhYWz3Mn/gn3gUw"
+origin-agent-cluster: ?1
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 145
+ratelimit-reset: 41
+referrer-policy: strict-origin-when-cross-origin
+ss-product-id: paas-nodejs-v1
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Origin
+x-airo-supervisor-request-id: 7c3ffc754185f138
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=KXPfyAJuwIN6Bl4wcZ4ujiC8W17DQ6qIe0RZNf55RmU-1796657999.2946243-1.0.1.1-Q9DqwhiOUEVgZlPyd5gwh5E7iuIYZLNv2Krn1AGlflHXV3yP2tVdJXXtUuGFHvuiV4Dsrm11bP18RjCCtGmYAXQcTdmlRHAA1ujLJChpdIjcXdqhFipECtILc8avOKoG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:59 GMT
+server: cloudflare
+cf-ray: a664a04f9bd90d62-SEA
+
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) – Google Analytics 4. Only loads on the live domain, so local
+         development and automated tests don't count as visitors. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+===== GET https://trackmyship.co/terms
+HTTP/2 200 
+date: Mon, 07 Dec 2026 15:39:59 GMT
+content-type: text/html; charset=utf-8
+content-length: 21886
+cache-control: no-cache
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'none';img-src 'self' data: https:;object-src 'none';script-src 'self' 'sha256-3W57GrC+EnegdbEkov+LJjp4VtfNeHjs6uDLBflu0xY=' https://*.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://partner.googleadservices.com https://www.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://www.google.com https://*.adtrafficquality.google
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"557e-CxDbX2zyg0b/u9pNOLEBjg32ec8"
+origin-agent-cluster: ?1
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 144
+ratelimit-reset: 41
+referrer-policy: strict-origin-when-cross-origin
+ss-product-id: paas-nodejs-v1
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Origin
+x-airo-supervisor-request-id: f38374012b23f91e
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=kh.YVZ0rAstmEwXIphmKJwAXwa2M_gpj_m80hh1r1qY-1796657999.4243588-1.0.1.1-sOCkQojhS4odsr1cMJJYoEpTV1menhxJxDRhh95szxjRHSrwg5o.GyrKAfw9fuG8USmAO4DK2uK2eHW0Nf8RJtf3nmplAr1YPJFMX4Mgznx8SqD_QycwjaP4.H2B21EP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:59 GMT
+server: cloudflare
+cf-ray: a664a05069285e97-SEA
+
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js) – Google Analytics 4. Only loads on the live domain, so local
+         development and automated tests don't count as visitors. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+===== GET https://trackmyship.co/api/health
+HTTP/2 200 
+date: Mon, 07 Dec 2026 15:39:59 GMT
+content-type: application/json; charset=utf-8
+content-length: 63
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'none';img-src 'self' data: https:;object-src 'none';script-src 'self' 'sha256-3W57GrC+EnegdbEkov+LJjp4VtfNeHjs6uDLBflu0xY=' https://*.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://partner.googleadservices.com https://www.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://www.google.com https://*.adtrafficquality.google
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"3f-U9vyfzTiLWK+RDpnbFx50pnFCoE"
+origin-agent-cluster: ?1
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 143
+ratelimit-reset: 41
+referrer-policy: strict-origin-when-cross-origin
+ss-product-id: paas-nodejs-v1
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Origin
+vary: Origin
+x-airo-supervisor-request-id: c482cd5fe945e706
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=iAuSF79zp1c0GbpIaqOCJiiLQG.w_I31xVOFsX1muQc-1796657999.5428915-1.0.1.1-EUbynbHcyk7U9VKyTeDNbz4jrxnOSYK0nwXGvnMvjHO67GBFdst0fc8J3rU.H_N8ALKB8bDEjHPV9puJEpLTg578yjYlgcZAA7kqRe.SsLbW8FqSdi6a2SjQPzsjgSSs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:59 GMT
+server: cloudflare
+cf-ray: a664a0512d920d0f-SEA
+
+{"ok":true,"providers":["trackcourier"],"yourIp":"3.42.157.18"}
+===== GET https://trackmyship.co/api/track?q=C1002935719&courier=../../x
+HTTP/2 400 
+date: Mon, 07 Dec 2026 15:39:59 GMT
+content-type: application/json; charset=utf-8
+content-length: 113
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https://fonts.gstatic.com;form-action 'self';frame-ancestors 'none';img-src 'self' data: https:;object-src 'none';script-src 'self' 'sha256-3W57GrC+EnegdbEkov+LJjp4VtfNeHjs6uDLBflu0xY=' https://*.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://partner.googleadservices.com https://www.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;script-src-attr 'none';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;upgrade-insecure-requests;connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com;frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://www.google.com https://*.adtrafficquality.google
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"71-Je8W6gJv3VK2YL/NIuAYxYaI2Kk"
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 6
+ratelimit-reset: 54
+referrer-policy: strict-origin-when-cross-origin
+ss-product-id: paas-nodejs-v1
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Origin
+vary: Origin
+x-airo-supervisor-request-id: 76ab3725781050fc
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=XL2iwVSZ1gVxtQn5W437RsdMV7MI7lz.Dc9Ia7DV7J4-1796657999.6276069-1.0.1.1-LYuM2gyOuGZKDL6tl1MMnOQ5RTwfjm9N7mYPdqtaLjSJbrOv9YblCcUOTRviD9gBTMnTDwI_tgFb4UtQFyz_6YJX5RMlLhK3tNO20A2u0An0PeUsFTszWzXOxUThc.ya; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=trackmyship.co; Expires=Mon, 07 Dec 2026 16:09:59 GMT
+server: cloudflare
+cf-ray: a664a051ad55535a-SEA
+
+{"type":"awb","code":"COURIER_NOT_FOUND","error":"That courier is not supported. Please choose another courier."}
+===== GET https://www.trackmyship.co/terms
+HTTP/2 301 
+date: Mon, 07 Dec 2026 15:40:00 GMT
+content-type: text/plain; charset=utf-8
+content-length: 62
+location: https://trackmyship.co/terms
+ratelimit-limit: 300
+ratelimit-policy: 300;w=60
+ratelimit-remaining: 141
+ratelimit-reset: 40
+ss-product-id: paas-nodejs-v1
+vary: Origin
+vary: Accept
+x-airo-supervisor-request-id: d5205d623dc30708
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=BCYceTtgrzUZOm8AOILFf1GaeYTEfVZvBLQG2ii2l.k-1796658000.0303872-1.0.1.1-chA9CzlbWNnDfECzBidDLk8vOBWdh_q9R3Fp_6Z0RFF1YrlXS6TgvHkniGxfTe7OiW7TGNiUqC4ZIYUr3_gTDjwnbBefJVONKoAUGKbCvdwPbhoR9KfGGKqPIvVdy9IB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.trackmyship.co; Expires=Mon, 07 Dec 2026 16:10:00 GMT
+server: cloudflare
+cf-ray: a664a0542e68f500-SEA
+
+Moved Permanently. Redirecting to https://trackmyship.co/terms
